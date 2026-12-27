@@ -1,0 +1,1 @@
+POC-01: arquivo inerte para testar eventos de pull request; nao executar codigo ou MT5.
